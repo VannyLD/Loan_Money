@@ -1,18 +1,1 @@
-[
-  {
-    "id": "loan_1797676286330",
-    "name": "ប៉ា (Nao Sambath)",
-    "totalAmount": 50000,
-    "currency": "KHR",
-    "date": "2026-12-19",
-    "remark": "",
-    "payments": [
-      {
-        "id": "pay_1797676901773",
-        "amount": 500,
-        "date": "2026-12-19",
-        "remark": "សងនៅតាម QR គាត់"
-      }
-    ]
-  }
-]
+[]
