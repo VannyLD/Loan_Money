@@ -6,6 +6,13 @@
     "currency": "KHR",
     "date": "2026-12-19",
     "remark": "",
-    "payments": []
+    "payments": [
+      {
+        "id": "pay_1797676901773",
+        "amount": 500,
+        "date": "2026-12-19",
+        "remark": "សងនៅតាម QR គាត់"
+      }
+    ]
   }
 ]
