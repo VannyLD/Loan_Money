@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "loan_1797690256383",
+    "name": "ប៉ា (NAO SAMBATH)",
+    "totalAmount": 52651810,
+    "currency": "KHR",
+    "date": "2026-08-08",
+    "dueDate": "",
+    "remark": "ខ្ជីទិញ MatePad ចូល",
+    "payments": []
+  }
+]
