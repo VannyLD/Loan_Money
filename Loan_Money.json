@@ -7,6 +7,13 @@
     "date": "2026-08-08",
     "dueDate": "",
     "remark": "ខ្ជីទិញ MatePad ចូល",
-    "payments": []
+    "payments": [
+      {
+        "id": "pay_1797690537603",
+        "amount": 4000000,
+        "date": "2026-10-16",
+        "remark": "សងប៉ានៅតាម QR Code គាត់ផ្ទាល់"
+      }
+    ]
   }
 ]
