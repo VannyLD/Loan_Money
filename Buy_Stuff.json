@@ -1,5 +1,27 @@
 [
   {
+    "id": "buy_1798102586452",
+    "name": "Huawei MatePad 11.5s",
+    "spec": "Ram 8/256",
+    "qty": 1,
+    "unitPrice": 155,
+    "currency": "USD",
+    "date": "2026-12-23",
+    "shop": "Vanna",
+    "remark": "ពេលយប់ Pay Done"
+  },
+  {
+    "id": "buy_1798102536250",
+    "name": "Huawei MatePad 11.5s Flash",
+    "spec": "RAM 8/256",
+    "qty": 1,
+    "unitPrice": 165,
+    "currency": "USD",
+    "date": "2026-12-23",
+    "shop": "Vanna",
+    "remark": "ពេលយប់ Pay Done"
+  },
+  {
     "id": "buy_1798102136104",
     "name": "Huawei MatePad 11.5s",
     "spec": "RAM 12/256",
@@ -7,7 +29,7 @@
     "unitPrice": 165,
     "currency": "USD",
     "date": "2026-12-24",
-    "shop": "",
+    "shop": "Vanna",
     "remark": "Pay Done ពេលថ្ងៃ 2 ដើម"
   }
 ]
